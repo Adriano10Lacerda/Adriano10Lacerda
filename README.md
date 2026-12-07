@@ -12,6 +12,9 @@
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoft&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adriano_Felix_Lacerda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adriano-felix-lacerda/)
+[![Email](https://img.shields.io/badge/Email-adrianolacerdasouza@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adrianolacerdasouza@gmail.com)
+
 </div>
 
 ---
@@ -68,6 +71,13 @@ I am growing toward **Cloud Infrastructure, Azure Administration and Infrastruct
 
 - Postgraduate degree in **Cloud Computing**
 - In progress: **AZ-104** → **MS-102** → **AZ-305**
+
+---
+
+## 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/adriano-felix-lacerda](https://www.linkedin.com/in/adriano-felix-lacerda/)
+- **Email:** [adrianolacerdasouza@gmail.com](mailto:adrianolacerdasouza@gmail.com)
 
 ---
 
